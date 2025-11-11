@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Política de Privacidad — Predicciones de Fútbol</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; line-height: 1.6; max-width: 800px; margin: 2rem auto; padding: 0 1rem; color: #333; }
+    h1 { color: #1a365d; }
+    h2 { margin-top: 1.5rem; color: #2d3748; }
+    ul { padding-left: 1.25rem; }
+    .footer { margin-top: 3rem; font-size: 0.9rem; color: #718096; }
+  </style>
+</head>
+<body>
+  <h1>Política de Privacidad</h1>
+  <p><strong>Última actualización:</strong> 12 de noviembre de 2025</p>
+
+  <h2>1. Información que recopilamos</h2>
+  <ul>
+    <li><strong>Datos de acceso:</strong> email, nombre y foto de perfil (solo si inicias sesión con Google o Facebook).</li>
+    <li><strong>Uso de la app:</strong> tus predicciones de partidos, historial de aciertos, y preferencias.</li>
+  </ul>
+
+  <h2>2. Cómo usamos tus datos</h2>
+  <ul>
+    <li>Para identificarte y permitirte participar en la clasificación.</li>
+    <li>Para notificarte sobre resultados (opcional).</li>
+    <li>Nunca vendemos ni compartimos tus datos con terceros.</li>
+  </ul>
+
+  <h2>3. Tus derechos</h2>
+  <p>Puedes:</p>
+  <ul>
+    <li>Acceder, corregir o eliminar tus datos en cualquier momento.</li>
+    <li>Exportar tus predicciones en formato JSON.</li>
+  </ul>
+
+  <h2 id="delete-account">4. Eliminación de cuenta y datos</h2>
+  <p>Para eliminar tu cuenta y todos tus datos permanentemente:</p>
+  <ol>
+    <li>Ingresa a la app y ve a <strong>Perfil → Configuración</strong>.</li>
+    <li>Haz clic en <strong>“Eliminar cuenta”</strong>.</li>
+    <li>O envía un email con asunto <strong>“Eliminar mi cuenta”</strong> a: 
+      <a href="mailto:clementedela@gmail.com">clementedela@gmail.com</a>
+    </li>
+  </ol>
+  <p>Responderemos en menos de 72 horas y borraremos todos tus datos de nuestros servidores.</p>
+
+  <div class="footer">
+    <p>© 2025 Predicciones de Fútbol. Hecho con ❤️ por Clem.</p>
+    <p>Responsable del tratamiento: clementedela@gmail.com</p>
+  </div>
+</body>
+</html>
